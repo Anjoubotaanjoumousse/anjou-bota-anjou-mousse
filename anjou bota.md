@@ -7,10 +7,11 @@ Créé en octobre 2011, **ANJOU BOTA** est un groupe informel, libre et indépen
 
 Notre groupe est ouvert à toutes les personnes désirant s'investir dans l'amélioration et l'approfondissement des connaissances floristiques dans le département de Maine-et-Loire.
 
-Pour échanger et connaître les lieux et dates des sorties, merci de vous inscrire (mail et nom) sur :  https://framalistes.org/sympa/info/anjou_bota
+Pour échanger et connaître les lieux et dates des sorties, merci de vous inscrire (mail et nom) sur :  <a href="https://framalistes.org/sympa/info/anjou_bota">Inscription pour recevoir les infos des sorties</a>
 
-Télécharge le programme de sorties de l'année : https://anjou-bota-mousse.frama.space/s/oiozPmFsFKeMsBz
+Télécharge ici : 
+<a href="https://anjou-bota-mousse.frama.space/s/oiozPmFsFKeMsBz">Programme de Sorties 2026</a>.
 
-Accède aux compte-rendus des sorties passées : https://anjou-bota-mousse.frama.space/s/Zc8GKfiLzrEQsEF
+Accède ici : <a href="https://anjou-bota-mousse.frama.space/s/Zc8GKfiLzrEQsEF">Compte-rendus des sorties passées</a>.
 
 ![Botanistes d'Anjou Bota]({% link images/IMG20240511160328.jpg %}) 
