@@ -7,6 +7,4 @@ Anjou Bota et Anjou Mousse sont 2 groupes informels constitués pour faciliter l
 
 Plus d'information aux onglets associés ....
 
-
-
-![Anjou Bota]({% link images/2020-10-10_ANJOU_BOTA_Blaison_49.JPG %}) 
+![Sortie Anjou bota Anjou Mousse]({% link images/SITE_Anjou_bota_Anjou_Mousse.jpg %}) 
