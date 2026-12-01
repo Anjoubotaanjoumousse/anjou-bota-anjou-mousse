@@ -11,7 +11,7 @@ Tous les ans, des sessions en salle et sur le terrain s'organisent au fil de l'e
 
 Pour échanger et connaître les lieux et dates des sorties, merci de vous inscrire sur : 
 
-https://framagroupes.org/sympa/info/anjou_mousse.
+https://framagroupes.org/sympa/info/anjou_mousse 
 
 
 Au plaisir de déterminer une  ou deux mousses ensemble !
