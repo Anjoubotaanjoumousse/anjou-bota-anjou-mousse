@@ -11,9 +11,13 @@ Tous les ans, des sessions en salle et sur le terrain s'organisent au fil de l'e
 
 Pour échanger et connaître les lieux et dates des sorties, merci de vous inscrire sur : 
 
-https://framagroupes.org/sympa/info/anjou_mousse 
+<a href="https://framagroupes.org/sympa/info/anjou_mousse"> Inscription pour recevoir les infos des sorties Anjou Mousse </a>
+
+Télécharge ici : <a href="https://anjou-bota-mousse.frama.space/s/o54efRiNifMjp6G "> Programme de Sorties Anjou Mousse 2026</a>
+
+Accède ici : <a href="https://anjou-bota-mousse.frama.space/s/2ArAktYgrdycQjL"> Compte-rendus des sorties passées</a>
 
 
-Au plaisir de déterminer une  ou deux mousses ensemble !
+Au plaisir de déterminer une ou deux mousses ensemble !
 
 ![Bryologues d'Anjou mousse]({% link images/2024-03-10__ANJOU_MOUSSE_Chanteloup_Etang (55).jpg %}) 
