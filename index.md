@@ -3,7 +3,7 @@ title: "Accueil"
 order: 1
 in_menu: true
 ---
-Anjou Bota et Anjou mousse sont 2 groupes informels constitués pour faciliter l'organisation de sorties de terrain et permettre la diffusion de l'information associée.
+<a href="#" class="bouton">Anjou Bota </a> et et <a href="#" class="bouton"> Anjou mousse</a> sont 2 groupes informels constitués pour faciliter l'organisation de sorties de terrain et permettre la diffusion de l'information associée.
 
 Plus d'information aux onglets associés ....
 
