@@ -1,8 +1,14 @@
 ---
-title: Accueil
+title: "Accueil"
 order: 1
+in_menu: true
 ---
+Anjou Bota et Anjou mousse sont 2 groupes informels constitués pour faciliter l'organisation de sorties de terrain et permettre la diffusion de l'information associée.
 
-# L'Échappée Belle
+Plus d'information par ici....
 
-L'Échappée Belle est **une association** qui a pour objet de soutenir et promouvoir des activités et des personnes qui travaillent autour de **valeurs de consentement, de bien commun et de prendre soin des personnes et de l’environnement**.
+[Anjou Bota]          [Anjou Mousse]
+
+
+
+![Anjou Mousse]({% link images/2024-03-10__ANJOU_MOUSSE_Chanteloup_Etang_Cryphea_heteromalla (3).JPG %}) 
