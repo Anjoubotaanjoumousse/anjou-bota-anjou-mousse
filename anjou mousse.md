@@ -3,7 +3,7 @@ title: "Anjou Mousse"
 order: 3
 in_menu: true
 ---
-Créé en 2024, ANJOU MOUSSE est, dans la lignée d'ANJOU BOTA, un groupe informel, libre et indépendant de toutes structures associatives existantes en Maine-et-Loire. Il s'appuie sur les outils développés par Tela Botanica et par le Conservatoire Botanique National de Brest.
+Créé en 2024, **ANJOU MOUSSE** est, dans la lignée d'ANJOU BOTA, un groupe informel, libre et indépendant de toutes structures associatives existantes en Maine-et-Loire. Il s'appuie sur les outils développés par Tela Botanica et par le Conservatoire Botanique National de Brest.
 
 Notre groupe est ouvert à toutes les personnes désirant s'investir dans l'amélioration et l'approfondissement des connaissances sur les bryophytes dans le département de Maine-et-Loire.
 
